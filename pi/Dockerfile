@@ -3,7 +3,7 @@ FROM node:24.18.0-trixie-slim
 # 基础工具 + Python（含 pip）+ PDF/Office 系统依赖
 RUN apt-get update \
   && apt-get install -y --no-install-recommends \
-     curl ca-certificates vim git \
+     curl ca-certificates vim git gh \
      python3 python3-pip python-is-python3 \
      qpdf poppler-utils \
      tesseract-ocr tesseract-ocr-chi-sim \
