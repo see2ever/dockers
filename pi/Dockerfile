@@ -18,7 +18,7 @@ RUN python3 -m pip install --break-system-packages --no-cache-dir \
      openpyxl python-pptx
 
 # 安装 pi 本体；docx/pptxgenjs 装到根 /node_modules，任意路径下 CJS/ESM 都可解析
-RUN npm install -g @earendil-works/pi-coding-agent@1.8.0 \
+RUN npm install -g @earendil-works/pi-coding-agent@1.12.0 \
   && npm install -g docx pptxgenjs \
   && corepack enable pnpm
 
